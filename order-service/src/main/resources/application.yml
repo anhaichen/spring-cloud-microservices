@@ -1,0 +1,24 @@
+server:
+  port: 8002
+
+spring:
+  application:
+    name: order-service
+  cloud:
+    nacos:
+      discovery:
+        enabled: false
+    sentinel:
+      enabled: false
+
+# Feign配置
+feign:
+  client:
+    user-service:
+      url: http://localhost:8001
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'

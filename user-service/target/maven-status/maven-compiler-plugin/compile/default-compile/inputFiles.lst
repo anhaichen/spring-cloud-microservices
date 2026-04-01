@@ -1,0 +1,4 @@
+/root/workspace/spring-cloud-projects/user-service/src/main/java/com/example/user/UserServiceApplication.java
+/root/workspace/spring-cloud-projects/user-service/src/main/java/com/example/user/entity/User.java
+/root/workspace/spring-cloud-projects/user-service/src/main/java/com/example/user/service/UserService.java
+/root/workspace/spring-cloud-projects/user-service/src/main/java/com/example/user/controller/UserController.java
